@@ -1,0 +1,31 @@
+[
+  {
+    "incident_id": "INC-001",
+    "alert_type": "Credential Compromise",
+    "risk_score": 92,
+    "user": "admin",
+    "source_ip": "185.220.101.45"
+  },
+  {
+    "incident_id": "INC-002",
+    "alert_type": "Phishing",
+    "risk_score": 65,
+    "user": "employee1",
+    "source_ip": "91.243.44.12"
+  },
+  {
+    "incident_id": "INC-003",
+    "alert_type": "Suspicious Login",
+    "risk_score": 35,
+    "user": "employee2",
+    "source_ip": "10.0.0.12"
+  },
+  {
+    "incident_id": "INC-004",
+    "alert_type": "Malware Detection",
+    "risk_score": 88,
+    "user": "employee3",
+    "source_ip": "203.0.113.77"
+  }
+]
+

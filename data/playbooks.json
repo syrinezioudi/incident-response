@@ -1,0 +1,43 @@
+{
+  "Credential Compromise": {
+    "CRITICAL": {
+      "playbook_name": "Credential Compromise – Critical",
+      "actions": [
+        "Disable affected user account",
+        "Force password reset",
+        "Invalidate active sessions",
+        "Block source IP",
+        "Notify SOC and IR team"
+      ]
+    }
+  },
+  "Phishing": {
+    "HIGH": {
+      "playbook_name": "Phishing Response – High",
+      "actions": [
+        "Block malicious domain",
+        "Remove phishing emails",
+        "Notify affected users",
+        "Update email filters"
+      ]
+    }
+  },
+  "Suspicious Login": {
+    "LOW": {
+      "playbook_name": "Suspicious Login – Low",
+      "actions": [
+        "Monitor account activity",
+        "Log incident for trend analysis"
+      ]
+    },
+    "HIGH": {
+      "playbook_name": "Suspicious Login – High",
+      "actions": [
+        "Force password reset",
+        "Enable MFA",
+        "Investigate login source"
+      ]
+    }
+  }
+}
+
